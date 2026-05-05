@@ -4,7 +4,7 @@ A template for deploying [Flue](https://www.flueframework.com/) agents to [Rende
 
 This template ships two webhook-triggered agents, a Postgres-backed session store, a single `render.yaml` Blueprint, and the Node.js build target — so the entire stack (web service plus database) deploys as one Blueprint. Agent conversations survive restarts and deploys.
 
-[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://dashboard.render.com/blueprint/new?repo=https://github.com/render-examples/flue)
+[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://dashboard.render.com/blueprint/new?repo=https://github.com/render-examples/flue-postgres)
 
 ## What's included
 
